@@ -1,0 +1,11 @@
+joblib
+fpdf2
+matplotlib
+numpy
+pandas
+pytest
+scikit-learn
+selenium
+shap
+streamlit
+xgboost
