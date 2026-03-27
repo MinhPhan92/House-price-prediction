@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Artifacts
+artifacts/
+*.joblib
+*.pkl
+model_metadata.json
+app_data.db
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
