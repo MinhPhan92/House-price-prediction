@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-03-27T04:44:16.360449+00:00",
+  "trained_at": "2026-08-09T16:10:07.190899+00:00",
   "target_column": "SalePrice",
   "feature_columns": [
     "MSSubClass",

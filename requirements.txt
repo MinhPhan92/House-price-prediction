@@ -1,11 +1,15 @@
 joblib
 fpdf2
+fastapi
 matplotlib
 numpy
 pandas
+pydantic
 pytest
+pydeck
 scikit-learn
 selenium
 shap
 streamlit
+uvicorn
 xgboost
